@@ -4,7 +4,7 @@
 
   
 
-![](https://komarev.com/ghpvc/?username=martin-cortis&color=53080E&abbreviated=true&style=for-the-badge)
+![](https://komarev.com/ghpvc/?username=martin-cortis&color=53080E&abbreviated=true&style=for-the-badge&label=🩸)
 
 
   

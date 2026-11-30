@@ -17,7 +17,7 @@
           </br>
           </br>
           </br>
-          i'll add my information here later. </br>
+            i'll add my information here later. </br>
                 </br>
                       </br>
                             </br>
@@ -26,13 +26,9 @@
 
 
 
-<details>
-<summary>spotify status</summary>
-          
 <a href="https://github.com/kittinan/spotify-github-profile">
            <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31kliqz4jhbuzq2fs3mdv4hcseoi&cover_image=true&theme=natemoo-re&show_offline=true&background_color=352D3A&interchange=true&profanity=false&hide_remaster=false&bar_color=666261&bar_color_cover=false">
     
-</details>
 
 
   <th><img width="268" height="476" alt="image" src="https://github.com/user-attachments/assets/555244a4-422a-48dc-a4ff-e425945de633" /></th>

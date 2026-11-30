@@ -49,23 +49,8 @@
   
 <div align="left">
     
-${\textsf{\color{#888483}    Hiya, my name's Danny and I'm 17 years old.}}$
 
-${\textsf{\color{#888483}    I prefer if people under 15 iwc or just don't int}}$
-
-${\textsf{\color{#a8a5a4}    unless we're close friends. I'm filipino-american,}}$
-
-${\textsf{\color{#a8a5a4}    and i am currently teaching myself hangul + tagalog}}$
-
-${\textsf{\color{#666261}    Transgay and taken. I prefer he/they pronouns.}}$
-
-${\textsf{\color{#484443}    I'm the host of a system.}}$
-
-${\textsf{\color{#484443}    My personality differs based off who is fronting. Please iwec always<3}}$
-
-[新book](https://love-you-todeath.atabook.org/)  [straw](https://deprecation-hunger.straw.page)
-
-${\textsf{\color{#666261}    Feel free to sign my ata ! My straw needs to be updated..}}$
+⠀⠀⠀ ⠀⠀⠀ ⠀⠀[新book](https://love-you-todeath.atabook.org/)  [straw](https://deprecation-hunger.straw.page)
 
 
 </div>
@@ -77,7 +62,7 @@ ${\textsf{\color{#666261}    Feel free to sign my ata ! My straw needs t
         <br>
             <p align="center">
                 ${\textsf{\color{#888483}    Sweethearts<3}}$
-            </p>Mahal, Lisid, Hayden, [Willy,](https://github.com/Azoaj) [Tiger,](https://github.com/heavenslapdog) [Hetmon,](https://github.com/Hetm0ngi) [Emi,](https://github.com/readb44int) [Sho](https://github.com/82-major)</p>
+            </p>Mahal, Lisid, Hayden, [Willy,](https://github.com/Azoaj) [Tiger,](https://github.com/heavenslapdog) [Hetmon,](https://github.com/Hetm0ngi) [Emi,](https://github.com/readb44int)</p>
               </p>
         </p>
         ㅤ<br>

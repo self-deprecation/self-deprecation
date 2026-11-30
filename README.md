@@ -5,66 +5,33 @@
 ![](https://komarev.com/ghpvc/?username=martin-cortis&color=666261&abbreviated=true&style=for-the-badge)
 
 
+  
+ <div align="center">
+<div class="center-table">
+<table>
+  <tr>
+    <p align="left"><td> <a href="https://love-you-todeath.atabook.org/" target="_blank">新book</a>        <a href="https://deprecation-hunger.straw.page" target="_blank">straw</a> </br>
+      </br>
+          </br>
+          </br>
+          </br>
+          i'll add my information here later. </br>
+                </br>
+                      </br>
+                            </br>
+                                  </br>
 
 
-<p align="center">
-<div align=center">
-<p align="center">
 
 
-ㅤ<table border="20" align="left">
-    <tr align="center"></tr>
-      <th>
-        <br>
-            <p align="right">
-              <a href="https://github.com/kittinan/spotify-github-profile">
+<details>
+<summary>spotify status</summary>
+          
+<a href="https://github.com/kittinan/spotify-github-profile">
            <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31kliqz4jhbuzq2fs3mdv4hcseoi&cover_image=true&theme=natemoo-re&show_offline=true&background_color=352D3A&interchange=true&profanity=false&hide_remaster=false&bar_color=666261&bar_color_cover=false">
-                </a>
-              </p>
-        </p>
-        ㅤ<br>
-      </th>
-    </table>
-  
-    
-  
-  
-  
-    
-  
-  
-  
-    
-  
-  
-  
-  i'll edit this stupid thing later
-  
-  
-
-  
-<div align="left">
     
-
-⠀⠀⠀ ⠀⠀⠀ ⠀⠀[新book](https://love-you-todeath.atabook.org/)  [straw](https://deprecation-hunger.straw.page)
-
+</details>
 
 
-</div>
+  <th><img width="268" height="476" alt="image" src="https://github.com/user-attachments/assets/555244a4-422a-48dc-a4ff-e425945de633" /></th>
 
-
-ㅤ<table border="20" align="left">
-    <tr align="center"></tr>
-      <th>
-        <br>
-            <p align="center">
-                ${\textsf{\color{#888483}    Sweethearts<3}}$
-            </p>Mahal, Lisid, Hayden, [Willy,](https://github.com/Azoaj) [Tiger,](https://github.com/heavenslapdog) [Hetmon,](https://github.com/Hetm0ngi) [Emi,](https://github.com/readb44int)</p>
-              </p>
-        </p>
-        ㅤ<br>
-      </th>
-    </table>
-        ㅤ<br>
-      </th>
-    </table>

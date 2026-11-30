@@ -17,7 +17,9 @@
           </br>
           </br>
           </br>
-            i'll add my information here later. </br>
+           i'll add my information here later. </br>
+  check out my straw and sign my ata in </br>
+ the mean time.
                 </br>
                       </br>
                             </br>

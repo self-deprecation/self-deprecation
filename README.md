@@ -38,10 +38,8 @@
   
   
   
+  i'll edit this stupid thing later
   
-  
-  
-
   
 
   
@@ -49,7 +47,7 @@
     
 
 ⠀⠀⠀ ⠀⠀⠀ ⠀⠀[新book](https://love-you-todeath.atabook.org/)  [straw](https://deprecation-hunger.straw.page)
-i'll edit this later 
+
 
 
 </div>

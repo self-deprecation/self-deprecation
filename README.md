@@ -5,10 +5,12 @@
 ![](https://komarev.com/ghpvc/?username=martin-cortis&color=666261&abbreviated=true&style=for-the-badge)
 
 
+
+
 <p align="center">
 <div align=center">
 <p align="center">
-<img align="right" src="https://files.catbox.moe/9wsq8a.webp" alt="image" width="320" />
+
 
 ㅤ<table border="20" align="left">
     <tr align="center"></tr>
@@ -23,10 +25,6 @@
         ㅤ<br>
       </th>
     </table>
-        ㅤ<br>
-      </th>
-    </table>
-
   
     
   
@@ -51,6 +49,7 @@
     
 
 ⠀⠀⠀ ⠀⠀⠀ ⠀⠀[新book](https://love-you-todeath.atabook.org/)  [straw](https://deprecation-hunger.straw.page)
+i'll edit this later 
 
 
 </div>

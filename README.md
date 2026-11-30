@@ -1,8 +1,10 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Mansalva&weight=300&size=17&duration=2400&pause=20&color=a8a5a4&center=true&vCenter=true&width=500&lines=I+never+found+us+in+romance,;But+I+can't+deny;There's+you+and+me+in+arguments." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Mansalva&weight=300&size=17&duration=2400&pause=20&color=930510&center=true&vCenter=true&width=500&lines=I+never+found+us+in+romance,;But+I+can't+deny;There's+you+and+me+in+arguments." alt="Typing SVG" /></a>
 
-![](https://komarev.com/ghpvc/?username=martin-cortis&color=666261&abbreviated=true&style=for-the-badge)
+  
+
+![](https://komarev.com/ghpvc/?username=martin-cortis&color=53080E&abbreviated=true&style=for-the-badge)
 
 
   
@@ -10,7 +12,7 @@
 <div class="center-table">
 <table>
   <tr>
-    <p align="left"><td> <a href="https://love-you-todeath.atabook.org/" target="_blank">新book</a>        <a href="https://deprecation-hunger.straw.page" target="_blank">straw</a> </br>
+    <p align="left"><td>   <a href="https://love-you-todeath.atabook.org/" target="_blank">新book</a>    <a href="https://deprecation-hunger.straw.page" target="_blank">straw</a> </br>
       </br>
           </br>
           </br>

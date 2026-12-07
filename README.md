@@ -12,7 +12,7 @@
 <div class="center-table">
 <table>
   <tr>
-    <p align="left"><td>   <a href="https://love-you-todeath.atabook.org/" target="_blank">新book</a>    <a href="https://deprecation-hunger.straw.page" target="_blank">straw</a> </br>
+    <p align="left"><td>    <a href="https://love-you-todeath.atabook.org/">新book</a>  <a href="https://deprecation-hunger.straw.page">Straw</a>  <a href="https://www.tumblr.com/mangomnkey?source=share">Art</a> </br>
       </br>
           </br>
           </br>
@@ -34,4 +34,18 @@
 
 
   <th><img width="268" height="476" alt="image" src="https://github.com/user-attachments/assets/555244a4-422a-48dc-a4ff-e425945de633" /></th>
+
+</td>
+</table>
+
+<p align="center">
+<details>
+<summary>Cuties</summary>
+ 
+Mahal  Lisid  Hayden  [Willy](https://github.com/milk-natchanon)  [Emi](https://github.com/readb44int)
+
+[Rayne](https://github.com/jay-gwalker)  [Tiger](https://github.com/heavenslapdog)  [Kenny](https://github.com/kennethwhen)  Tiger  [Gourm](https://github.com/neurodystrophy)
+
+</details>
+</p>
 

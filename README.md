@@ -1,9 +1,5 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Creepster&weight=300&size=25&duration=2400&pause=20&color=553730&center=true&vCenter=true&width=500&lines=I+never+found+us+in+romance,;But+I+can't+deny;There's+you+and+me+in+arguments." alt="Typing SVG" /></a>
-
-  
-
 ![](https://komarev.com/ghpvc/?username=martin-cortis&color=311A1F&abbreviated=true&style=for-the-badge&label=🩸)
 
 
@@ -12,7 +8,7 @@
 <div class="center-table">
 <table>
   <tr>
-    <p align="left"><td>   <a href="https://love-you-todeath.atabook.org/">新book</a>  <a href="https://deprecation-hunger.straw.page">Straw</a>  <a href="https://www.tumblr.com/mangomnkey?source=share">Art</a> </br>
+    <p align="left"><td>  <a href="https://love-you-todeath.atabook.org/">新book</a>  <a href="https://deprecation-hunger.straw.page">Straw</a>  <a href="https://www.tumblr.com/mangomnkey?source=share">Art</a> </br>
       </br>
           </br>
           </br>
@@ -33,6 +29,7 @@
 
 
   <th><img alt="image" src="https://files.catbox.moe/l9nvtk.webp" /></th>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Creepster&weight=300&size=25&duration=2400&pause=20&color=553730&center=true&vCenter=true&width=500&lines=I+never+found+us+in+romance,;But+I+can't+deny;There's+you+and+me+in+arguments." alt="Typing SVG" /></a>
 
 </td>
 </table>

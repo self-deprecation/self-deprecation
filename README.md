@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Mansalva&weight=300&size=17&duration=2400&pause=20&color=930510&center=true&vCenter=true&width=500&lines=I+never+found+us+in+romance,;But+I+can't+deny;There's+you+and+me+in+arguments." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Creepster&weight=300&size=25&duration=2400&pause=20&color=553730&center=true&vCenter=true&width=500&lines=I+never+found+us+in+romance,;But+I+can't+deny;There's+you+and+me+in+arguments." alt="Typing SVG" /></a>
 
   
 
-![](https://komarev.com/ghpvc/?username=martin-cortis&color=53080E&abbreviated=true&style=for-the-badge&label=🩸)
+![](https://komarev.com/ghpvc/?username=martin-cortis&color=311A1F&abbreviated=true&style=for-the-badge&label=🩸)
 
 
   

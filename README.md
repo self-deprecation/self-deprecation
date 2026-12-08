@@ -12,14 +12,13 @@
 <div class="center-table">
 <table>
   <tr>
-    <p align="left"><td>    <a href="https://love-you-todeath.atabook.org/">新book</a>  <a href="https://deprecation-hunger.straw.page">Straw</a>  <a href="https://www.tumblr.com/mangomnkey?source=share">Art</a> </br>
+    <p align="left"><td>   <a href="https://love-you-todeath.atabook.org/">新book</a>  <a href="https://deprecation-hunger.straw.page">Straw</a>  <a href="https://www.tumblr.com/mangomnkey?source=share">Art</a> </br>
       </br>
           </br>
           </br>
           </br>
            i'll add my information here later. </br>
-  check out my straw and sign my ata in </br>
- the mean time.
+  check out my links !
                 </br>
                       </br>
                             </br>
@@ -33,7 +32,7 @@
     
 
 
-  <th><img width="268" height="476" alt="image" src="https://github.com/user-attachments/assets/555244a4-422a-48dc-a4ff-e425945de633" /></th>
+  <th><img alt="image" src="https://files.catbox.moe/l9nvtk.webp" /></th>
 
 </td>
 </table>

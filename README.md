@@ -28,7 +28,7 @@
     
 
 
-  <th><img alt="image" src="https://files.catbox.moe/l9nvtk.webp" /></th>
+  <th><img alt="image" src="https://files.catbox.moe/dzzzzo.gif" /></th>
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Creepster&weight=300&size=25&duration=2400&pause=20&color=553730&center=true&vCenter=true&width=500&lines=I+never+found+us+in+romance,;But+I+can't+deny;There's+you+and+me+in+arguments." alt="Typing SVG" /></a>
 
 </td>

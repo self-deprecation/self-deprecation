@@ -33,8 +33,10 @@
 
 </td>
 </table>
+</div>
 
-<p align="center">
+<div align="left">
+<p align="left">
 <details>
 <summary>Cuties</summary>
  
@@ -44,4 +46,17 @@ Mahal  Lisid  Hayden  [Willy](https://github.com/milk-natchanon) �
 
 </details>
 </p>
+</div>
+
+<div align="right">
+<p align="right">
+<details>
+<summary>Nominations</summary>
+ 
+<img width="539" height="27" alt="Screenshot 2026-12-15 1 14 14 AM" src="https://github.com/user-attachments/assets/5aab8762-05d3-4d0b-a695-1336fb75de2c" />
+
+
+</details>
+</p>
+</div>
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=martin-cortis&color=311A1F&abbreviated=true&style=for-the-badge&label=🩸)
+![](https://komarev.com/ghpvc/?username=martin-cortis&color=161510&abbreviated=true&style=for-the-badge&label=🩸)
 
 
   
@@ -24,12 +24,12 @@
 
 
 <a href="https://github.com/kittinan/spotify-github-profile">
-           <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31kliqz4jhbuzq2fs3mdv4hcseoi&cover_image=true&theme=natemoo-re&show_offline=true&background_color=352D3A&interchange=true&profanity=false&hide_remaster=false&bar_color=666261&bar_color_cover=false">
+           <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31kliqz4jhbuzq2fs3mdv4hcseoi&cover_image=true&theme=natemoo-re&show_offline=true&background_color=352D3A&interchange=true&profanity=false&hide_remaster=false&bar_color=E2DCC6&bar_color_cover=false">
     
 
 
-  <th><img alt="image" src="https://files.catbox.moe/165frj.gif" /></th>
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Creepster&weight=300&size=25&duration=2400&pause=20&color=553730&center=true&vCenter=true&width=500&lines=I+never+found+us+in+romance,;But+I+can't+deny;There's+you+and+me+in+arguments." alt="Typing SVG" /></a>
+  <th><img width="450" height="450" alt="image" src="https://files.catbox.moe/um9ggd.webp"/></th>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Creepster&weight=300&size=25&duration=2400&pause=20&color=E2DCC6&center=true&vCenter=true&width=500&lines=I+never+found+us+in+romance,;But+I+can't+deny;There's+you+and+me+in+arguments." alt="Typing SVG" /></a>
 
 </td>
 </table>

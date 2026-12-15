@@ -1,6 +1,6 @@
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=martin-cortis&color=161510&abbreviated=true&style=for-the-badge&label=🩸)
+![](https://komarev.com/ghpvc/?username=martin-cortis&color=C8BFAC&style=for-the-badge&label=ㅤㅤㅤㅤㅤ)
 
 
   
@@ -14,7 +14,7 @@
           </br>
           </br>
            i'll add my information here later. </br>
-  check out my links !
+  check out my links !</br>
                 </br>
                       </br>
                             </br>

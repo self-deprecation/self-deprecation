@@ -8,7 +8,7 @@
 <div class="center-table">
 <table>
   <tr>
-    <p align="left"><td>  <a href="https://self-deprecation.atabook.org/?page=1">Ata</a> <a href="https://selfinflicteddeprevation.straw.page">Straw</a> <a href="https://www.tumblr.com/mangomnkey?source=share">Art</a> <a href="https://dannys-comms.straw.page">Comms</a> </br>
+    <p align="left"><td>  <a href="https://self-deprecation.atabook.org/?page=1">Ata</a> <a href="https://selfinflicteddeprevation.straw.page">Straw</a> <a href="https://www.tumblr.com/mangomnkey?source=share">Art</a> <a href="https://mangomnkeyscomms.carrd.co/">Comms</a> </br>
       </br>
           </br>
           </br>

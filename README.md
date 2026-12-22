@@ -47,7 +47,8 @@
 
 
   <th><img width="540" height="540" alt="9ad6f68db596124de2d7b37814669416" src="https://github.com/user-attachments/assets/93e147db-288c-454f-9874-9206abe8f769" /></th>
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Creepster&weight=300&size=25&duration=2400&pause=20&color=86B690&center=true&vCenter=true&width=500&lines=I+never+found+us+in+romance,;But+I+can't+deny;There's+you+and+me+in+arguments." alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Creepster&weight=300&size=25&duration=2400&pause=20&color=86B690&center=true&vCenter=true&width=500&lines=Let+me+see+your+hidden+rush,;I'll+make+you+want+it" alt="Typing SVG" /></a>
+
 
 </td>
 </table>

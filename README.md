@@ -8,15 +8,23 @@
 <div class="center-table">
 <table>
   <tr>
+    </br>
+    </br>
+       
     <p align="left"><td>  <a href="https://self-deprecation.atabook.org/?page=1">Ata</a> <a href="https://selfinflicteddeprevation.straw.page">Straw</a> <a href="https://www.tumblr.com/mangomnkey?source=share">Art</a> <a href="https://mangomnkeyscomms.carrd.co/">Comms</a> </br>
       </br>
           </br>
           </br>
           </br>
-           i'll add my information here later. </br>
-  check out my links !</br>
+   Howdy to all passing by. </br>
+   Name's Danny, I'm a 17 yr old artist.</br>
+   I'm autistic with other</br>
+   disorders that I won't disclose.
                 </br>
                       </br>
+   My whispers on ponytown are</br>
+   disabled to friends only.</br>
+   Contact me through my ata.
                             </br>
                                   </br>
 

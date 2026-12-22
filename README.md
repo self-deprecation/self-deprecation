@@ -1,6 +1,15 @@
 <div align="center">
-
-![](https://komarev.com/ghpvc/?username=martin-cortis&color=C8BFAC&style=for-the-badge&label=ㅤㅤㅤㅤㅤ)
+    </br>
+     </br>
+     </br>
+     </br>
+     </br>
+     </br>
+     </br>
+     </br>
+     </br>
+ 
+![](https://komarev.com/ghpvc/?username=martin-cortis&color=7CB496&style=for-the-badge&label=ㅤㅤㅤㅤㅤ)
 
 
   
@@ -11,7 +20,7 @@
     </br>
     </br>
        
-    <p align="left"><td>  <a href="https://self-deprecation.atabook.org/?page=1">Ata</a> <a href="https://selfinflicteddeprevation.straw.page">Straw</a> <a href="https://www.tumblr.com/mangomnkey?source=share">Art</a> <a href="https://mangomnkeyscomms.carrd.co/">Comms</a> </br>
+    <p align="left"><td>  <a href="https://self-deprecation.atabook.org/?page=1">Ata</a> <a href="https://selfinflicteddeprevation.straw.page">Straw</a> <a href="https://www.tumblr.com/mangomnkey?source=share">Tumblr</a> <a href="https://mangomnkeyscomms.carrd.co/">Comms</a> </br>
       </br>
           </br>
           </br>
@@ -37,8 +46,8 @@
     
 
 
-  <th><img width="640" height="640" alt="9ad6f68db596124de2d7b37814669416" src="https://github.com/user-attachments/assets/93e147db-288c-454f-9874-9206abe8f769" /></th>
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Creepster&weight=300&size=25&duration=2400&pause=20&color=E2DCC6&center=true&vCenter=true&width=500&lines=I+never+found+us+in+romance,;But+I+can't+deny;There's+you+and+me+in+arguments." alt="Typing SVG" /></a>
+  <th><img width="540" height="540" alt="9ad6f68db596124de2d7b37814669416" src="https://github.com/user-attachments/assets/93e147db-288c-454f-9874-9206abe8f769" /></th>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Creepster&weight=300&size=25&duration=2400&pause=20&color=86B690&center=true&vCenter=true&width=500&lines=I+never+found+us+in+romance,;But+I+can't+deny;There's+you+and+me+in+arguments." alt="Typing SVG" /></a>
 
 </td>
 </table>

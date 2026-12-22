@@ -16,17 +16,18 @@
           </br>
           </br>
           </br>
-   Howdy to all passing by. </br>
-   Name's Danny, I'm a 17 yr old artist.</br>
-   I'm autistic with other</br>
-   disorders that I won't disclose.
+   Eng/Filoㅤㅤ17 yrs old artist </br>
                 </br>
                       </br>
    My whispers on ponytown are</br>
    disabled to friends only.</br>
-   Contact me through my ata.
+   Contact me through my ata.</br>
                             </br>
                                   </br>
+    C+H is always welcome unless</br>
+   my ponytown name says otherwise.
+</br>
+</br>
 
 
 
@@ -36,7 +37,7 @@
     
 
 
-  <th><img width="450" height="450" alt="image" src="https://files.catbox.moe/um9ggd.webp"/></th>
+  <th><img width="640" height="640" alt="9ad6f68db596124de2d7b37814669416" src="https://github.com/user-attachments/assets/93e147db-288c-454f-9874-9206abe8f769" /></th>
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Creepster&weight=300&size=25&duration=2400&pause=20&color=E2DCC6&center=true&vCenter=true&width=500&lines=I+never+found+us+in+romance,;But+I+can't+deny;There's+you+and+me+in+arguments." alt="Typing SVG" /></a>
 
 </td>
@@ -46,7 +47,7 @@
 <div align="left">
 <p align="left">
 <details>
-<summary>Cuties</summary>
+<summary>Beloved People.</summary>
  
 Mahal  Lisid  Hayden  [Willy](https://github.com/milk-natchanon)  [Emi](https://github.com/readb44int)
 
@@ -59,9 +60,11 @@ Mahal  Lisid  Hayden  [Willy](https://github.com/milk-natchanon) �
 <div align="right">
 <p align="right">
 <details>
-<summary>Nominations</summary>
- 
+<summary>Nominations.</summary>
+
 <img width="539" height="27" alt="Screenshot 2026-12-15 1 14 14 AM" src="https://github.com/user-attachments/assets/5aab8762-05d3-4d0b-a695-1336fb75de2c" />
+<img width="1247" height="314" alt="image" src="https://github.com/user-attachments/assets/1ce1eb42-aafc-47d2-8827-1016fb19aeba" />
+
 
 
 </details>

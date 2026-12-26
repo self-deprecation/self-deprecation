@@ -20,7 +20,7 @@
     </br>
     </br>
        
-    <p align="left"><td>  <a href="https://self-deprecation.atabook.org/?page=1">Ata</a> <a href="https://scary-mmonsters.straw.page">Straw</a> <a href="https://www.tumblr.com/mangomnkey?source=share">Tumblr</a> <a href="https://mangomnkeyscomms.carrd.co/">Comms</a> </br>
+    <p align="left"><td>  <a href="https://self-deprecation.atabook.org/?page=1">Ata</a> <a href=".">WIP Straw</a> <a href="https://www.tumblr.com/mangomnkey?source=share">Tumblr</a> <a href="https://mangomnkeyscomms.carrd.co/">Comms</a> </br>
       </br>
           </br>
           </br>

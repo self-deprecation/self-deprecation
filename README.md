@@ -34,7 +34,9 @@
 </br>
 
 
-<img width="1186" height="784" alt="image" src="https://github.com/user-attachments/assets/0455582a-644b-4cc4-916e-ecd5309c5d61" />
+<img width="600" height="277" alt="tumblr_22c1f03ff10f0f1b02c4eb51f6b3cfd5_a79c5b79_640" src="https://github.com/user-attachments/assets/7dbc5a9b-ed6e-487e-ab99-8320e0ec27f8" />
+
+
 
 
 
